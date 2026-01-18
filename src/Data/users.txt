@@ -1,0 +1,14 @@
+张三 123456 true
+李四 114514 false
+王五 594188 true
+Alice 888888 true
+Bob abc123 false
+Tom 777Abc false
+赵六 zhao@666 true
+钱七 qian_777 false
+001 999999 true
+002 000000 false
+
+removel 123456 true
+
+鱼梦 123456 true

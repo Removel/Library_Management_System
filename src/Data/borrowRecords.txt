@@ -1,0 +1,16 @@
+张三 百年孤独 true
+李四 小王子 false
+王五 白夜行 true
+赵六 三体 true
+刘七 哈利·波特与魔法石 false
+陈八 挪威的森林 true
+杨九 围城 false
+周十 人类简史 true
+钱多多 百年孤独 true
+钱多多 小王子 false
+钱多多 三体 true
+学习委员 挪威的森林 false
+学习委员 围城 true
+学习委员 人类简史 false
+书虫 平凡的世界 true
+书虫 解忧杂货店 true
