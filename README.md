@@ -17,9 +17,8 @@
 ### 📁 整体目录结构
 ```
 ├── src/                    # 源代码目录
-├── requirements/          # 学校要求文档
+├── H大学.......          # 学校要求文档
 ├── CMakeLists.txt        # CMake构建配置
-├── main.cpp              # 主程序入口
 └── README.md             # 项目说明文档
 ```
 
